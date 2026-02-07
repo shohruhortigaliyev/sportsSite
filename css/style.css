@@ -1,0 +1,458 @@
+/* lexend-200 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Lexend";
+  font-style: normal;
+  font-weight: 200;
+  src: url("../fonts/lexend-v26-latin-200.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* lexend-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Lexend";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/lexend-v26-latin-regular.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* lexend-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Lexend";
+  font-style: normal;
+  font-weight: 500;
+  src: url("../fonts/lexend-v26-latin-500.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* lexend-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Lexend";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../fonts/lexend-v26-latin-600.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+*,
+*::before *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul,
+ol {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+img {
+  object-fit: cover;
+  display: flex;
+}
+html {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+main {
+  flex-grow: 1;
+}
+body {
+  font-family: "Lexend";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 2%;
+  /* background: linear-gradient(#000,#fff); */
+}
+
+.container {
+  width: 100%;
+  max-width: 1404px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 30px;
+  padding-left: 30px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+}
+/* header start */
+.header {
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-logo-image {
+}
+.site-nav {
+}
+.site-nav-list {
+  display: flex;
+  gap: 44px;
+}
+.site-nav-item {
+}
+.sitee-nav-link {
+  font-size: 14px;
+  line-height: 1;
+  color: #2c2c2c;
+  text-transform: uppercase;
+}
+.header-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 20px;
+
+  text-transform: uppercase;
+  color: #2c2c2c;
+}
+.btn {
+  border: 1px solid #2c2c2c;
+  border-radius: 38px;
+}
+/* header end */
+/* hero start */
+.hero {
+  margin-top: 53px;
+  margin-bottom: 120px;
+}
+.hero__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-transform: uppercase;
+}
+.hero__subtitile {
+  font-size: 16px;
+  font-weight: 400;
+}
+.hero__title {
+  font-size: 148px;
+  font-weight: 600;
+  line-height: 125%;
+  letter-spacing: -4%;
+}
+.hero__video-wrapper {
+  border-radius: 48px;
+  overflow: hidden;
+}
+/* hero end */
+/* category start */
+.category {
+  margin-bottom: 120px;
+}
+.category__container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.category__content {
+}
+.category__title {
+  font-weight: 500;
+  font-size: 24px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.category__desc {
+  max-width: 456px;
+  color: #7a7a7a;
+}
+.category__list {
+  max-width: 440px;
+  padding-right: 30px;
+  width: 100%;
+}
+.category__list__item {
+  border-bottom: 1px solid #cbcbcb;
+  transition: 0.3s;
+}
+.category__list__item :hover {
+  transform: scale(1.05);
+}
+.category__link {
+  color: #2c2c2c;
+  padding-top: 24;
+  padding-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 500;
+  font-size: 40px;
+  text-transform: uppercase;
+}
+.arrow-icon {
+}
+/* category end */
+
+/* cardd START */
+
+.cardd {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 120px;
+  margin-bottom: 120px;
+  max-width: 1024px;
+  width: 100%;
+}
+.cardd__card {
+}
+.cardd__card-title {
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 100%;
+  letter-spacing: -4%;
+  width: 506px;
+  text-align: center;
+}
+.cardd__content {
+  padding-top: 64px;
+  display: flex;
+}
+.cardd__content--group {
+  /* display: flex; */
+}
+.cardd__content--nav {
+  max-width: 500px;
+  width: 100%;
+  background: #ededed;
+  margin: 10px;
+  border-radius: 30px;
+  /* display: flex;
+  flex-direction: column; */
+  margin-bottom: 24px;
+}
+
+.cardd__content--group:nth-child(2) {
+  margin-top: 156px;
+  margin-left: 24px;
+}
+.cardd__content--span {
+  display: flex;
+  /* gap: 32px; */
+  flex-direction: column;
+  padding: 45px 95px 69px 45px;
+}
+.cardd__content--span-img {
+  width: 64px;
+  padding-bottom: 32px;
+  object-fit: fill;
+}
+.carddcontentspan-title {
+}
+.cardd__span-title {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+}
+.cardd__span-desc {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 2%;
+  color: #7a7a7a;
+}
+.cardd-image-wrapper {
+  width: 64px;
+  height: 64px;
+}
+
+/* cardd END */
+/* offer start */
+.offer {
+  margin-bottom: 120px;
+}
+.offer__container {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  gap: 64px;
+}
+
+.offer__title {
+  max-width: 507px;
+  text-transform: uppercase;
+  font-size: 48px;
+  letter-spacing: -4;
+  line-height: 1;
+  text-align: center;
+}
+.offer__card {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.offer__card__plan {
+  /* width: 100%; */
+  /* width: 1344px; */
+  position: relative;
+  background: rgba(237, 237, 237, 1);
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.plan__btn {
+  padding: 12px 24px;
+  margin-left: 48px;
+  text-transform: uppercase;
+  width: 212px;
+  transition: 0.3s;
+}
+
+.plan__btn:hover {
+  /* transition: 1%; */
+  background-color: #2c2c2c;
+  color: #cbcbcb;
+}
+.plan__btn:active {
+  /* background-color: #7a7a7a; */
+  color: #cbcbcb;
+  transform: scale(0.95);
+}
+
+.plan__content {
+  padding: 48px;
+  text-align: end;
+  /* padding-right: 48px; */
+}
+.plan__title {
+  text-transform: uppercase;
+  font-size: 32px;
+}
+.plan__desc {
+  padding-left: 129px;
+  max-width: 346px;
+  color: rgba(122, 122, 122, 1);
+}
+
+.plan__img {
+  position: absolute;
+  bottom: 0px;
+}
+.plan__image1 {
+  right: 298px;
+}
+.plan__image2 {
+  right: 380px;
+}
+.plan__image3 {
+  right: 350px;
+}
+/* offer end */
+
+/* footer start */
+
+.footer {
+  margin-bottom: 160px;
+  /* text-align: end; */
+}
+.footer__container {
+  display: flex;
+  justify-content: space-between;
+}
+.footer__card {
+  display: flex;
+  flex-direction: column;
+  gap: 63px;
+}
+.footer__card-content {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22px;
+  letter-spacing: 2%;
+  max-width: 350px;
+  color: rgba(122, 122, 122, 1);
+}
+.footer__card-image {
+}
+.footer__desc {
+}
+.footer__card-gmail {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.power-gmail {
+  font-weight: 500px;
+  font-size: 14px;
+  line-height: 1%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+}
+.footer__gmali-icon {
+  display: flex;
+  /* justify-content: space-between; */
+  gap: 12px;
+}
+.image-icon {
+  object-fit: fill;
+}
+.card-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 113px;
+}
+.footer__container-card-two {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+.footer__container-list {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  gap: 32px;
+}
+.footer__list__item {
+  color: rgba(122, 122, 122, 1);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+}
+.foterr-btn {
+  display: flex;
+  justify-content: flex-end;
+  padding-bottom: 30px;
+}
+.footer__btn {
+display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #000;
+  width: 180px;
+  padding: 10px 20px;
+  border-radius: 30px;
+}
+.btn-title {
+  font-family: "Lexend";
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+}
+/* footer end */
